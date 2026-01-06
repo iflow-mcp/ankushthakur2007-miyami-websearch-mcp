@@ -1,5 +1,5 @@
 {
-  "name": "miyami-websearch-mcp",
+  "name": "@iflow-mcp/ankushthakur2007-miyami-websearch-mcp",
   "version": "1.6.0",
   "description": "MCP server providing web search and content extraction for LLMs",
   "main": "dist/index.js",
